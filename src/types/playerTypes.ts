@@ -12,5 +12,7 @@ export interface playerTypes {
 export interface playerPageTypes {
     players: playerTypes[];
     page: number;
+    size: number;
+    totalElements: number;
     totalPages: number;
 }
