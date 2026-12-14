@@ -28,9 +28,11 @@ function JoinForm() {
                 <input
                     type="text"
                     required
+                    placeholder="3–12 letters or numbers"
                     value={username}
                     onChange={(event) => setUsername(event.target.value)}
                 />
+                <p className="field-hint">Letters and numbers only, 3–12 characters</p>
             </label>
 
             <label>
@@ -38,9 +40,11 @@ function JoinForm() {
                 <input
                     type="password"
                     required
+                    placeholder="At least 8 characters"
                     value={password}
                     onChange={(event) => setPassword(event.target.value)}
                 />
+                <p className="field-hint">At least 8 characters</p>
             </label>
 
             <label>
