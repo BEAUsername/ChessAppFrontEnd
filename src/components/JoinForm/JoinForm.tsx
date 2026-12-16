@@ -32,7 +32,6 @@ function JoinForm() {
                     value={username}
                     onChange={(event) => setUsername(event.target.value)}
                 />
-                <p className="field-hint">Letters and numbers only, 3–12 characters</p>
             </label>
 
             <label>
@@ -44,7 +43,6 @@ function JoinForm() {
                     value={password}
                     onChange={(event) => setPassword(event.target.value)}
                 />
-                <p className="field-hint">At least 8 characters</p>
             </label>
 
             <label>
